@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Keiyo-Bay.dev — 貝のノートPC</title>
+  <rect width="64" height="64" rx="15" fill="#145e59"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 39 11.2 24.2Q9.2 19.2 14.8 17.7Q14.7 12.1 21.4 12.8Q23.1 7.3 28.1 10Q32 4.9 36 10Q41.5 7.4 43 12.8Q49.7 12 49.3 17.7Q55 19 52.8 24.2L46 39Z" fill="#fff4d6"/>
+    <g fill="none" stroke="#297b73" stroke-width="2.6">
+      <path d="M20 18.5 23.4 24M32 13.8v7.3M44 18.5 40.6 24"/>
+    </g>
+    <g fill="#145e59"><circle cx="25" cy="29" r="2"/><circle cx="39" cy="29" r="2"/></g>
+    <path d="M29 32q3 3.6 6 0" fill="none" stroke="#145e59" stroke-width="1.8"/>
+    <path d="M17 40.5h30l7 7.7q1.5 2.1-1.2 3.2-19 6.1-41.5 0-2.6-.9-.9-3.2Z" fill="#a7d9bd"/>
+    <path d="M20 44h24M29 49h6" fill="none" stroke="#145e59" stroke-width="2.4"/>
+  </g>
+</svg>
