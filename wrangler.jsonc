@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Cloudflare ダッシュボードの Worker 名と一致させる
+  "name": "keiyo-bay-dev",
+  "compatibility_date": "2026-12-01",
+  // npm run generate で生成した静的サイトをそのまま配信する(サーバー処理なし)
+  "assets": {
+    "directory": "./.output/public",
+    "not_found_handling": "404-page"
+  }
+}
