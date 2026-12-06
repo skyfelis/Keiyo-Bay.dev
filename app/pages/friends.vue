@@ -1,5 +1,5 @@
 <script setup>
-useHead({ title: '近隣コミュニティ' })
+usePageMetadata('近隣コミュニティ', '船橋や東葛地区で活動する近隣の技術コミュニティを紹介します。')
 </script>
 
 <template>

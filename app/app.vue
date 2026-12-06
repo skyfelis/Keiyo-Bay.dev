@@ -1,5 +1,17 @@
 <script setup>
 useHead({ titleTemplate: title => title ? title + ' | Keiyo-Bay.dev' : 'Keiyo-Bay.dev' })
+const route = useRoute()
+const origin = useRuntimeConfig().public.siteUrl
+const pageUrl = computed(() => new URL(route.path.replace(/\/+$/, '') + '/', origin).href)
+const image = new URL('/social-card.png', origin).href
+const imageAlt = 'Keiyo-Bay.devと、手を振るマスコットのべいしぇる'
+useHead(() => ({ link: [{ rel: 'canonical', href: pageUrl.value }] }))
+useSeoMeta({
+  ogSiteName: 'Keiyo-Bay.dev', ogLocale: 'ja_JP', ogUrl: () => pageUrl.value,
+  ogImage: image, ogImageType: 'image/png', ogImageWidth: 1200, ogImageHeight: 630,
+  ogImageAlt: imageAlt, twitterCard: 'summary_large_image', twitterImage: image,
+  twitterImageAlt: imageAlt
+})
 </script>
 <template>
   <div class="site-layout">

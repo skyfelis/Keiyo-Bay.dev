@@ -1,5 +1,5 @@
 <script setup>
-useHead({ title: '行動規範' })
+usePageMetadata('行動規範', 'Keiyo-Bay.devのイベントとDiscordに参加するときの行動規範と相談先を案内します。')
 </script>
 
 <template>
