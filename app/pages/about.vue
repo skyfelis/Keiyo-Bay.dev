@@ -1,5 +1,5 @@
 <script setup>
-useHead({ title: 'Keiyo-Bay.devとは' })
+usePageMetadata('Keiyo-Bay.devとは', '沿線で学ぶ学生とエンジニアが集まるKeiyo-Bay.devの活動地域と、もくもく会・LT会を紹介します。')
 </script>
 
 <template>

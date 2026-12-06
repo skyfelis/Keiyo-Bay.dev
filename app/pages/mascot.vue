@@ -1,5 +1,5 @@
 <script setup>
-useHead({ title: 'マスコット「べいしぇる」' })
+usePageMetadata('マスコット「べいしぇる」', '貝のノートPCをモチーフにしたマスコット「べいしぇる」の姿と名前の由来を紹介します。')
 </script>
 
 <template>

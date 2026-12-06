@@ -1,5 +1,5 @@
 <script setup>
-useHead({ title: '運営者の紹介' })
+usePageMetadata('運営者の紹介', 'Keiyo-Bay.devを個人で運営する深瀬みおりのプロフィールと公式リンクです。')
 </script>
 
 <template>

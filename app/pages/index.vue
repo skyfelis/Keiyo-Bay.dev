@@ -1,3 +1,7 @@
+<script setup>
+usePageMetadata('', '市川・浦安・江戸川を中心に活動する、情報処理を学ぶ学生とITエンジニアのための地域コミュニティです。')
+</script>
+
 <template>
   <section class="hero shell">
     <div class="intro">

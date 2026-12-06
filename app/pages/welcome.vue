@@ -1,5 +1,5 @@
 <script setup>
-useHead({ title: 'はじめての方へ' })
+usePageMetadata('はじめての方へ', '初めて参加する方へ。もくもく会とLT会の内容、connpassでの申し込み、Discordでの交流を案内します。')
 </script>
 <template>
   <GuidePage>
